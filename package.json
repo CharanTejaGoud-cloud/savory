@@ -3,12 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "next dev --no-turbo",
+    "build": "next build --no-turbo",
     "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
+    "@swc/helpers": "^0.5.17",
     "framer-motion": "^12.23.24",
     "lightningcss": "^1.30.2",
     "next": "^16.0.0",
